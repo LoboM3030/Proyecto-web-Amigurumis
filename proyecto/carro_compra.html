@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carro de Compras</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="estilos/tarjeta_estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top !important;" style="background-color: rgb(165, 184, 189) !important;">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">BARTOGURUMIS</a>
+          <img src="img/agujas-de-tejer.png" alt="Logo" srcset="">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse " id="navbarCollapse">
+            <ul class="navbar-nav me-auto mb-2 mb-md-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tienda.html">Tienda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="libros.html">Libros</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+            <a class="carrito" style="border: 1px white;" href="carro_compra.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+            </a>
+            <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3">
+              <input type="search" class="form-control form-control-dark" placeholder="Buscar..." aria-label="Search">
+            </form>
+            <div class="text-end">
+               <a button type="button" class="btn btn-outline-light me-2" href="login.html">Panel de Control
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-fill-gear" viewBox="0 0 16 16">
+                        <path d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm-9 8c0 1 1 1 1 1h5.256A4.493 4.493 0 0 1 8 12.5a4.49 4.49 0 0 1 1.544-3.393C9.077 9.038 8.564 9 8 9c-5 0-6 3-6 4Zm9.886-3.54c.18-.613 1.048-.613 1.229 0l.043.148a.64.64 0 0 0 .921.382l.136-.074c.561-.306 1.175.308.87.869l-.075.136a.64.64 0 0 0 .382.92l.149.045c.612.18.612 1.048 0 1.229l-.15.043a.64.64 0 0 0-.38.921l.074.136c.305.561-.309 1.175-.87.87l-.136-.075a.64.64 0 0 0-.92.382l-.045.149c-.18.612-1.048.612-1.229 0l-.043-.15a.64.64 0 0 0-.921-.38l-.136.074c-.561.305-1.175-.309-.87-.87l.075-.136a.64.64 0 0 0-.382-.92l-.148-.045c-.613-.18-.613-1.048 0-1.229l.148-.043a.64.64 0 0 0 .382-.921l-.074-.136c-.306-.561.308-1.175.869-.87l.136.075a.64.64 0 0 0 .92-.382l.045-.148ZM14 12.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0Z"/>
+                    </svg>
+               </a>
+              <a button type="button" class="btn btn-warning" href="registro.html">Iniciar Sesion
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-in-left" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M10 3.5a.5.5 0 0 0-.5-.5h-8a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-2a.5.5 0 0 1 1 0v2A1.5 1.5 0 0 1 9.5 14h-8A1.5 1.5 0 0 1 0 12.5v-9A1.5 1.5 0 0 1 1.5 2h8A1.5 1.5 0 0 1 11 3.5v2a.5.5 0 0 1-1 0v-2z"/>
+                  <path fill-rule="evenodd" d="M4.146 8.354a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5H14.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+    </nav>
+            <h2>Tu Pedido</h2>
+            <div class="container">
+
+                <section class="h-100 h-custom" class="tabla_venta">
+                    <div class="container py-5 h-100">
+                      <div class="row d-flex justify-content-center align-items-center h-100 p-5">
+                        <div class="col">
+                          <div class="card">
+                            <div class="card-body p-4">
+                  
+                              <div class="row">
+                  
+                                <div class="col-lg-7">
+                  
+                                  <div class="d-flex justify-content-between align-items-center mb-4">
+                                  </div>
+                                  <img src="img/imagen_2.jpg"  alt="Muñeco" srcset="">
+            
+                                  <div class="col-7 col-md-6 col-lg-6 name align-center" class="texto">
+                                    <h3>Muneco a Crochet Grogu- The Mandalorian</h3>
+                                    <p style="font-size:10px;" class="textos_envio_gratis_1">¡ENVÍO GRATIS A MÁS DE 500 LOCALIDADES EN TODO EL PAÍS!</p>
+                                </div>
+            
+                                <div class="col-6 col-md-2 qty align-self-center text-right">
+                                    <label for="cantidadencarro"><h3>Cantidad:</h3></label>
+                                    <div class="qty-box">
+                                        <a href="javascript:void(0)" onclick="modificarProductoCarro(3170,0,194);" title="Sacar uno" class="remover">
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-dash-square" viewBox="0 0 16 16">
+                                            <path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/>
+                                            <path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z"/>
+                                          </svg>
+                                        </a>
+                                        <input class="form-control cantidadencarro" id="cantidadencarro" data-stock="194" data-id="3170" type="text" value="1">
+                                        <a href="javascript:void(0)" onclick="modificarProductoCarro(3170,2,194);" title="Agregar uno" class="add">
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-plus-square" viewBox="0 0 16 16">
+                                            <path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/>
+                                            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                                          </svg>
+                                        </a>
+                                   </div>
+                                   
+                                </div> 
+                                <h3> Precio Final:$2.472</h3
+                                  >
+                            </div>
+                                <div class="col-lg-5" style="margin-left: -199px;">
+                  
+                                    <div class="card-container">
+    
+                                        <div class="front">
+                                            <div class="image">
+                                                <img src="img/chip.png" alt="chip">
+                                                <img src="img/visa.png" alt="Tarjeta Visa">
+                                            </div>
+                                            <div class="card-number-box">################</div>
+                                            <div class="flexbox">
+                                                <div class="box">
+                                                    <span>Titular de la Trajeta</span>
+                                                    <div class="card-holder-name">Nombre Completo</div>
+                                                </div>
+                                                <div class="box">
+                                                    <span>Vencimiento</span>
+                                                    <div class="expiration">
+                                                        <span class="exp-month">mm</span>
+                                                        <span class="exp-year">yy</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                
+                                        <div class="back">
+                                            <div class="stripe"></div>
+                                            <div class="box">
+                                                <span>cvv</span>
+                                                <div class="cvv-box"></div>
+                                                <img src="img/visa.png" alt="Tarjeta Visa">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <form action="">
+                                        <div class="inputBox">
+                                            <span>Numero De La Tarjeta</span>
+                                            <input type="text" maxlength="16" class="card-number-input">
+                                        </div>
+                                        <div class="inputBox">
+                                            <span>Titular de la tarjeta</span>
+                                            <input type="text" class="card-holder-input">
+                                        </div>
+                                        <div class="flexbox">
+                                            <div class="inputBox">
+                                                <span>Vencimiento mm</span>
+                                                <select name="" id="" class="month-input">
+                                                    <option value="month" selected disabled>mes</option>
+                                                    <option value="01">01</option>
+                                                    <option value="02">02</option>
+                                                    <option value="03">03</option>
+                                                    <option value="04">04</option>
+                                                    <option value="05">05</option>
+                                                    <option value="06">06</option>
+                                                    <option value="07">07</option>
+                                                    <option value="08">08</option>
+                                                    <option value="09">09</option>
+                                                    <option value="10">10</option>
+                                                    <option value="11">11</option>
+                                                    <option value="12">12</option>
+                                                </select>
+                                            </div>
+                                            <div class="inputBox">
+                                                <span>Vencimiento yy</span>
+                                                <select name="" id="" class="year-input">
+                                                    <option value="year" selected disabled>año</option>
+                                                    <option value="2023">2023</option>
+                                                    <option value="2024">2024</option>
+                                                    <option value="2025">2025</option>
+                                                    <option value="2026">2026</option>
+                                                    <option value="2027">2027</option>
+                                                    <option value="2028">2028</option>
+                                                    <option value="2029">2029</option>
+                                                    <option value="2030">2030</option>
+                                                    <option value="2031">2031</option>
+                                                    <option value="2032">2032</option>
+                                                </select>
+                                            </div>
+                                            <div class="inputBox">
+                                                <span>cvv</span>
+                                                <input type="text" maxlength="4" class="cvv-input">
+                                            </div>
+                                        </div>
+                                        <input type="submit" value="Aceptar" class="submit-btn">
+                                    </form>
+                                    </div>
+                                  </div>
+                  
+                                </div>
+                  
+                              </div>
+                  
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+            </div>
+            <script src="js.js"></script> <!--js de la tarjeta-->
+</body>
+
+<footer class="container-fluid bg-grey text-center text-white">
+
+  <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 ">
+    <h6 class="text-uppercase mb-4 font-weight-bold">País/región: Argentina</h6>
+    <p>
+      <a class="text-white">Asistencia</a>
+    </p>
+    <p>
+      <a class="text-white">Politica de Privacidad</a>
+    </p>
+    <a class="text-white">Redes</a>
+    <p>
+    </p>
+  </div>
+
+    <hr class="w-100 clearfix d-md-none" />
+
+    <hr class="w-100 clearfix d-md-none" />
+
+    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+      <h6 class="text-uppercase mb-4 font-weight-bold">Contacto</h6>
+      <p><i class="fas fa-home mr-3"></i> Rocca, BA 10012</p>
+      <p><i class="fas fa-envelope mr-3"></i> info@gmail.com</p>
+    </div>
+
+    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+      <h6 class="text-uppercase mb-4 font-weight-bold">Siguenos</h6>
+      <button type="button" class="btn btn-outline-secondary">
+       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+          <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path>
+        </svg>
+      <span class="visually-hidden">Button</span>
+    </button>
+
+    <button type="button" class="btn btn-outline-secondary">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"></path>
+     </svg>
+      <span class="visually-hidden">Button</span>
+    </button>
+
+    <button type="button" class="btn btn-outline-secondary">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+        <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z"></path>
+      </svg>
+      <span class="visually-hidden">Button</span>
+    </button>
+    <h6> © 2023 Copyright:</h6>
+    </div>
+    </div>
+</footer>
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+</html>
